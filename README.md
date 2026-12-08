@@ -160,6 +160,7 @@ npm run lint-test     Test all code is linted properly
 | [2141-maximum-running-time-of-n-computers](https://github.com/dennis23314063/LeetHub/tree/master/2141-maximum-running-time-of-n-computers) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/dennis23314063/LeetHub/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/dennis23314063/LeetHub/tree/master/2244-number-of-laser-beams-in-a-bank) |
+| [2256-minimum-average-difference](https://github.com/dennis23314063/LeetHub/tree/master/2256-minimum-average-difference) |
 | [2392-successful-pairs-of-spells-and-potions](https://github.com/dennis23314063/LeetHub/tree/master/2392-successful-pairs-of-spells-and-potions) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/dennis23314063/LeetHub/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2625-increment-submatrices-by-one](https://github.com/dennis23314063/LeetHub/tree/master/2625-increment-submatrices-by-one) |
@@ -395,6 +396,7 @@ npm run lint-test     Test all code is linted properly
 | [1732-find-the-highest-altitude](https://github.com/dennis23314063/LeetHub/tree/master/1732-find-the-highest-altitude) |
 | [1895-largest-magic-square](https://github.com/dennis23314063/LeetHub/tree/master/1895-largest-magic-square) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/dennis23314063/LeetHub/tree/master/2059-unique-length-3-palindromic-subsequences) |
+| [2256-minimum-average-difference](https://github.com/dennis23314063/LeetHub/tree/master/2256-minimum-average-difference) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/dennis23314063/LeetHub/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2625-increment-submatrices-by-one](https://github.com/dennis23314063/LeetHub/tree/master/2625-increment-submatrices-by-one) |
 | [3364-minimum-positive-sum-subarray](https://github.com/dennis23314063/LeetHub/tree/master/3364-minimum-positive-sum-subarray) |
